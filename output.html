@@ -1,0 +1,241 @@
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+  <link as="style"
+    href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900"
+    onload="this.rel='stylesheet'" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <title>Cardiocare</title>
+  <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style type="text/tailwindcss">
+    :root {
+        --primary-50: #f0fdf4;
+        --primary-100: #dcfce7;
+        --primary-200: #bbf7d0;
+        --primary-300: #86efac;
+        --primary-400: #4ade80;
+        --primary-500: #22c55e;
+        --primary-600: #16a34a;
+        --primary-700: #15803d;
+        --primary-800: #166534;
+        --primary-900: #14532d;
+        --primary-950: #052e16;
+      }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900" style='font-family: Inter, "Noto Sans", sans-serif;'>
+  <div class="relative flex size-full min-h-screen flex-col overflow-x-hidden group/design-root">
+    <div class="layout-container flex h-full grow flex-col">
+      <header class="flex items-center justify-between whitespace-nowrap border-b border-gray-200 px-10 py-4">
+        <div class="flex items-center gap-3 text-gray-800">
+          <svg class="h-8 w-8 text-primary-500" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z"
+              fill="currentColor"></path>
+          </svg>
+          <h2 class="text-xl font-bold tracking-tight">Heart Health Predictor</h2>
+        </div>
+        <div class="flex flex-1 justify-end gap-4">
+          <nav class="flex items-center gap-6">
+            <a class="text-base font-medium text-gray-600 hover:text-gray-900 transition-colors" href="#">Home</a>
+            <a class="text-base font-medium text-gray-600 hover:text-gray-900 transition-colors" href="#">About</a>
+            <a class="text-base font-medium text-gray-600 hover:text-gray-900 transition-colors"
+              href="contact.html">Contact</a>
+          </nav>
+          <div class="flex items-center gap-4">
+            <button
+              class="relative flex items-center justify-center rounded-full h-10 w-10 text-gray-500 hover:bg-gray-100 hover:text-gray-700 transition-colors">
+              <span class="material-symbols-outlined"> notifications </span>
+            </button>
+            <div
+              class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-white shadow-sm"
+              style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA7esTwrfPPbNM9kbvF1DdXj0QcSIeAOznV58Wf_0UbRT0dt8bdH6V_IjW5xJto0MpGuHLIJn2cuwHday8S4jPWxgq6-LIDN2qf-SvKSC5Fx2yGO6VCl6EXp3kY2eM9m-m7uIGbfvBmhKye7Nvq_mkK0upAOBzjW5YSNUlyb5joSNmkNQR8musC0Q9wkmJMoP94lTSjXsLTcRwTTTdpVfZX2TbMdruUXg6jNb-9JxxPPf0c4dcVB3SF-gxw7SeIlk3HUU7Kvzs_huk");'>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="flex-1 px-10 py-12 md:px-20 lg:px-40">
+        <div class="mx-auto max-w-4xl space-y-12">
+          <div class="space-y-4 text-center">
+            <h1 class="text-4xl font-bold tracking-tighter sm:text-5xl">Your Heart Health Prediction</h1>
+            <p class="text-gray-600 text-lg">Based on the information you provided, here is your result.</p>
+          </div>
+          <div class="rounded-xl border border-red-200 bg-red-50 p-8 shadow-sm">
+            <div class="flex flex-col items-center gap-4 text-center">
+              <div class="rounded-full bg-red-100 p-3">
+                <span class="material-symbols-outlined text-4xl text-red-600"> favorite </span>
+              </div>
+              <div class="space-y-2">
+                <p class="text-base font-medium text-red-700">Risk Level</p>
+                <p class="text-5xl font-bold tracking-tight text-red-900">High Risk</p>
+              </div>
+              <p class="max-w-prose text-red-800">
+                Your risk of developing heart disease is currently classified as high. This means that several factors
+                in your profile suggest an elevated likelihood of
+                heart-related issues. It's important to understand that this prediction is not a diagnosis but a crucial
+                indicator that you would benefit from further evaluation
+                and proactive measures.
+              </p>
+            </div>
+          </div>
+          <div class="space-y-8">
+            <div>
+              <h2 class="text-2xl font-bold tracking-tight mb-4">Understanding Your Risk</h2>
+              <p class="text-gray-600 leading-relaxed">
+                Several factors contributed to this assessment, including your age, family history, lifestyle choices,
+                and certain health metrics. While a high-risk prediction can
+                be concerning, it also presents an opportunity to take control of your heart health and make positive
+                changes.
+              </p>
+            </div>
+            <div>
+              <h2 class="text-2xl font-bold tracking-tight mb-6">Recommendations</h2>
+              <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div
+                  class="flex flex-col items-start gap-4 rounded-lg border border-gray-200 bg-white p-6 shadow-sm transition-all hover:shadow-md">
+                  <div class="flex size-12 items-center justify-center rounded-full bg-primary-100 text-primary-600">
+                    <span class="material-symbols-outlined"> medical_services </span>
+                  </div>
+                  <div class="space-y-1">
+                    <h3 class="text-lg font-semibold">Consult a Doctor</h3>
+                    <p class="text-sm text-gray-600">Schedule an appointment with a healthcare professional to discuss
+                      your results and receive personalized guidance.</p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col items-start gap-4 rounded-lg border border-gray-200 bg-white p-6 shadow-sm transition-all hover:shadow-md">
+                  <div class="flex size-12 items-center justify-center rounded-full bg-primary-100 text-primary-600">
+                    <span class="material-symbols-outlined"> nutrition </span>
+                  </div>
+                  <div class="space-y-1">
+                    <h3 class="text-lg font-semibold">Improve Your Diet</h3>
+                    <p class="text-sm text-gray-600">Adopt a heart-healthy diet rich in fruits, vegetables, and whole
+                      grains, while limiting saturated fats and sodium.</p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col items-start gap-4 rounded-lg border border-gray-200 bg-white p-6 shadow-sm transition-all hover:shadow-md">
+                  <div class="flex size-12 items-center justify-center rounded-full bg-primary-100 text-primary-600">
+                    <span class="material-symbols-outlined"> fitness_center </span>
+                  </div>
+                  <div class="space-y-1">
+                    <h3 class="text-lg font-semibold">Increase Physical Activity</h3>
+                    <p class="text-sm text-gray-600">Engage in regular physical activity, aiming for at least 150
+                      minutes of moderate-intensity exercise per week.</p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col items-start gap-4 rounded-lg border border-gray-200 bg-white p-6 shadow-sm transition-all hover:shadow-md">
+                  <div class="flex size-12 items-center justify-center rounded-full bg-primary-100 text-primary-600">
+                    <span class="material-symbols-outlined"> smoking_rooms </span>
+
+                  </div>
+                  <div class="space-y-1">
+                    <h3 class="text-lg font-semibold">Quit Smoking</h3>
+                    <p class="text-sm text-gray-600">If you smoke, quitting is one of the best things you can do for
+                      your heart. Support programs are available.</p>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col items-start gap-4 rounded-lg border border-gray-200 bg-white p-6 shadow-sm transition-all hover:shadow-md">
+                  <div class="flex size-12 items-center justify-center rounded-full bg-primary-100 text-primary-600">
+                    <span class="material-symbols-outlined"> self_improvement </span>
+                  </div>
+                  <div class="space-y-1">
+                    <h3 class="text-lg font-semibold">Manage Stress</h3>
+                    <p class="text-sm text-gray-600">Practice relaxation techniques, mindfulness, or other
+                      stress-reducing activities to improve your mental well-being.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h2 class="text-2xl font-bold tracking-tight mb-6">Educational Resources</h2>
+              <div class="space-y-4">
+                <a class="flex items-center gap-4 rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition-all hover:border-primary-300 hover:shadow-md"
+                  href="#">
+                  <div
+                    class="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary-100 text-primary-600">
+                    <span class="material-symbols-outlined"> book </span>
+                  </div>
+                  <div>
+                    <p class="font-medium text-gray-800">Understanding Heart Disease</p>
+                    <p class="text-sm text-gray-600">Learn about types, risk factors, and prevention.</p>
+                  </div>
+                  <span class="material-symbols-outlined ml-auto text-gray-400"> chevron_right </span>
+                </a>
+                <a class="flex items-center gap-4 rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition-all hover:border-primary-300 hover:shadow-md"
+                  href="#">
+                  <div
+                    class="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary-100 text-primary-600">
+                    <span class="material-symbols-outlined"> restaurant_menu </span>
+                  </div>
+                  <div>
+                    <p class="font-medium text-gray-800">Heart-Healthy Eating Guide</p>
+                    <p class="text-sm text-gray-600">Discover recipes and tips for a balanced diet.</p>
+                  </div>
+                  <span class="material-symbols-outlined ml-auto text-gray-400"> chevron_right </span>
+                </a>
+                <a class="flex items-center gap-4 rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition-all hover:border-primary-300 hover:shadow-md"
+                  href="#">
+                  <div
+                    class="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary-100 text-primary-600">
+                    <span class="material-symbols-outlined"> smoke_free </span>
+                  </div>
+                  <div>
+                    <p class="font-medium text-gray-800">Smoking Cessation Resources</p>
+                    <p class="text-sm text-gray-600">Find tools and support to help you quit.</p>
+                  </div>
+                  <span class="material-symbols-outlined ml-auto text-gray-400"> chevron_right </span>
+                </a>
+              </div>
+            </div>
+            <div
+              class="flex flex-col items-center gap-4 rounded-lg bg-primary-50 p-8 text-center border border-primary-200">
+              <h2 class="text-2xl font-bold tracking-tight text-primary-900">Take the Next Step</h2>
+              <p class="max-w-md text-primary-800">Ready to discuss your results? Schedule a consultation with a
+                healthcare professional to get personalized advice and create a plan for a healthier heart.</p>
+              <button
+                class="inline-flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-md h-12 px-6 bg-primary-600 text-white text-base font-bold shadow-md transition-all hover:bg-primary-700">
+                <span class="truncate">Schedule a Consultation</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const risk = localStorage.getItem('risk');
+      const riskElem = document.querySelector('.text-5xl');
+      const explanationElem = document.querySelector('.max-w-prose');
+      if (riskElem && risk) riskElem.innerText = risk;
+      if (risk === "Low Risk") {
+        if (riskElem) {
+          riskElem.classList.remove('text-red-900');
+          riskElem.classList.add('text-green-700');
+          riskElem.innerText = "Low Risk";
+        }
+        if (explanationElem) {
+          explanationElem.innerText =
+            "Your risk of heart disease is currently classified as low. Maintain healthy habits and regular checkups!";
+          explanationElem.classList.remove('text-red-800');
+          explanationElem.classList.add('text-green-700');
+        }
+      }
+      // For High Risk, your HTML already shows the correct info
+    });
+  </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Cardio care</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #d41131;
+        --secondary-color: #fcf8f9;
+        --text-primary: #1b0d10;
+        --text-secondary: #9a4c59;
+      }
+    </style>
+</head>
+<body class="bg-[var(--secondary-color)]" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col overflow-x-hidden group/design-root">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f3e7e9] px-10 py-4">
+<div class="flex items-center gap-3 text-[var(--text-primary)]">
+<span class="material-symbols-outlined text-3xl text-[var(--primary-color)]">monitor_heart</span>
+<h2 class="text-[var(--text-primary)] text-2xl font-bold leading-tight tracking-[-0.015em]">HeartWise</h2>
+</div>
+<nav class="flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-8">
+<a class="text-[var(--text-primary)] text-base font-medium leading-normal hover:text-[var(--primary-color)] transition-colors" href="home.html">Home</a>
+<a class="text-[var(--text-primary)] text-base font-medium leading-normal hover:text-[var(--primary-color)] transition-colors" href="about.html">About</a>
+<a class="text-[var(--text-primary)] text-base font-medium leading-normal hover:text-[var(--primary-color)] transition-colors" href="resources.html">Resources</a>
+<a class="text-[var(--text-primary)] text-base font-medium leading-normal hover:text-[var(--primary-color)] transition-colors" href="contact.html">Contact</a>
+</div>
+
+</nav>
+</header>
+<main class="flex flex-1 flex-col">
+<section class="relative">
+<div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZqTfQpHpNhrBupQ7M9IE5rUGs5c8i6kGO2h0z8viU0j89FNT_GXR7XiMGjCPwb5y8We5FSjyCY_OEtfN_OIxnLgPHPARXQBJel-bp-a7VA4poWfKIqA0rMsPgKMr79arTf6rwjSJu5-1iHHXDcl4ErXapSx1Poq96J0s8Yrbp_JV7Yl9HjsESmctTPKSEvhXG5VSxM77cWPzE-16QEEh8cmkjrwV-CbHTBlxsvTFER6ivpcYCksgHc-3oY0Y2VbtAg0_CZ0onQu8");'></div>
+<div class="absolute inset-0 bg-black/50"></div>
+<div class="relative px-40 py-48 flex justify-center">
+<div class="layout-content-container flex flex-col items-center max-w-3xl text-center text-white">
+<h1 class="text-6xl font-black leading-tight tracking-tighter">Predict Your Heart Disease Risk</h1>
+<p class="mt-4 text-lg font-normal leading-normal max-w-2xl">
+                  Take control of your heart health with our advanced prediction tool. Get personalized insights and resources to help you stay healthy.
+                </p>
+<a href="prediction.html" 
+  class="mt-8 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 bg-[var(--primary-color)] text-[var(--secondary-color)] text-lg font-bold leading-normal tracking-[0.015em] hover:bg-red-700 transition-colors">
+  Start Prediction
+</a>
+<a href="http://localhost:3000/bot.html" target="_blank"
+  class="mt-8 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-8 bg-[var(--primary-color)] text-[var(--secondary-color)] text-lg font-bold leading-normal tracking-[0.015em] hover:bg-red-700 transition-colors">
+  Chat with Bot
+</a>
+</div>
+</div>
+</section>
+<section class="px-40 py-24 bg-white">
+<div class="layout-content-container flex flex-col items-center max-w-[960px] mx-auto">
+<div class="text-center">
+<h2 class="text-[var(--text-primary)] text-4xl font-black leading-tight tracking-[-0.033em]">Key Features</h2>
+<p class="mt-4 text-[var(--text-secondary)] text-lg font-normal leading-normal max-w-2xl">
+                  Our website offers a range of features to help you understand and manage your heart health.
+                </p>
+</div>
+<div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex flex-col items-center text-center">
+<div class="flex items-center justify-center h-16 w-16 rounded-full bg-red-100 text-[var(--primary-color)]">
+<span class="material-symbols-outlined text-4xl">favorite</span>
+</div>
+<h3 class="mt-6 text-[var(--text-primary)] text-xl font-bold leading-tight">Accurate Prediction</h3>
+<p class="mt-2 text-[var(--text-secondary)] text-base font-normal leading-normal">
+                    Our prediction tool uses advanced algorithms to provide accurate risk assessments based on your personal health data.
+                  </p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="flex items-center justify-center h-16 w-16 rounded-full bg-red-100 text-[var(--primary-color)]">
+<span class="material-symbols-outlined text-4xl">insights</span>
+</div>
+<h3 class="mt-6 text-[var(--text-primary)] text-xl font-bold leading-tight">Personalized Insights</h3>
+<p class="mt-2 text-[var(--text-secondary)] text-base font-normal leading-normal">
+                    Receive tailored recommendations and insights to help you make informed decisions about your heart health.
+                  </p>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="flex items-center justify-center h-16 w-16 rounded-full bg-red-100 text-[var(--primary-color)]">
+<span class="material-symbols-outlined text-4xl">auto_stories</span>
+</div>
+<h3 class="mt-6 text-[var(--text-primary)] text-xl font-bold leading-tight">Educational Resources</h3>
+<p class="mt-2 text-[var(--text-secondary)] text-base font-normal leading-normal">
+                    Access a library of articles, guides, and resources to learn more about heart disease prevention and management.
+                  </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-white border-t border-solid border-t-[#f3e7e9]">
+<div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+<div class="flex justify-center space-x-8">
+<a class="text-base text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors" href="#">Privacy Policy</a>
+<a class="text-base text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors" href="">Terms of Service</a>
+<a class="text-[var(--text-primary)] text-base font-medium leading-normal hover:text-[var(--primary-color)] transition-colors" href="contact.html">Contact</a>
+</div>
+<p class="mt-8 text-center text-base text-[var(--text-secondary)]">© 2024 HeartWise. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>

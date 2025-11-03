@@ -1,0 +1,284 @@
+<html>
+
+<head>
+  <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+  <link as="style"
+    href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900"
+    onload="this.rel='stylesheet'" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <title>Stitch Design</title>
+  <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <style>
+    /* Animated Gradient Background */
+    body {
+      background: linear-gradient(-45deg, #fff5f5, #f0f9ff, #fff0f6, #f9f9f9);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientBG {
+      0% {
+        background-position: 0% 50%;
+      }
+
+      50% {
+        background-position: 100% 50%;
+      }
+
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    /* Floating medical icons */
+    .floating-icon {
+      position: absolute;
+      opacity: 0.1;
+      width: 80px;
+      animation: float 12s infinite ease-in-out;
+    }
+
+    .floating-icon:nth-child(1) {
+      top: 15%;
+      left: 10%;
+      animation-delay: 0s;
+    }
+
+    .floating-icon:nth-child(2) {
+      top: 40%;
+      left: 85%;
+      animation-delay: 3s;
+    }
+
+    .floating-icon:nth-child(3) {
+      top: 70%;
+      left: 20%;
+      animation-delay: 6s;
+    }
+
+    .floating-icon:nth-child(4) {
+      top: 80%;
+      left: 70%;
+      animation-delay: 9s;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0px) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-40px) rotate(10deg);
+      }
+
+      100% {
+        transform: translateY(0px) rotate(0deg);
+      }
+    }
+
+    /* Fade-in for form */
+    .fade-in {
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="relative flex size-full min-h-screen flex-col group/design-root"
+    style='font-family: Inter, "Noto Sans", sans-serif;'>
+
+    <!-- Floating background medical icons -->
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png" class="floating-icon" />
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966500.png" class="floating-icon" />
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966537.png" class="floating-icon" />
+    <img src="https://cdn-icons-png.flaticon.com/512/2966/2966525.png" class="floating-icon" />
+
+    <div class="layout-container flex h-full grow flex-col relative z-10">
+      <!-- HEADER -->
+      <header
+        class="flex items-center justify-between whitespace-nowrap border-b border-solid border-stone-200 px-10 py-3 bg-white/70 backdrop-blur-md shadow-md">
+        <div class="flex items-center gap-4 text-stone-800">
+          <svg class="h-8 w-8 text-[#d41131]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M13.8261 30.5736C16.7203 29.8826 20.2244 29.4783 24 29.4783C27.7756 29.4783 31.2797 29.8826 34.1739 30.5736C36.9144 31.2278 39.9967 32.7669 41.3563 33.8352L24.8486 7.36089C24.4571 6.73303 23.5429 6.73303 23.1514 7.36089L6.64374 33.8352C8.00331 32.7669 11.0856 31.2278 13.8261 30.5736Z"
+              fill="currentColor"></path>
+          </svg>
+          <h2 class="text-stone-900 text-lg font-bold">Health Insights</h2>
+        </div>
+        <div class="flex flex-1 justify-end gap-8">
+          <div class="flex items-center gap-9">
+            <a class="text-stone-900 text-sm font-medium hover:text-[#d41131]" href="#">Home</a>
+            <a class="text-stone-900 text-sm font-medium hover:text-[#d41131]" href="about.html">About</a>
+            <a class="text-stone-900 text-sm font-medium hover:text-[#d41131]" href="#">Services</a>
+            <a class="text-stone-900 text-sm font-medium hover:text-[#d41131]" href="contact.html">Contact</a>
+          </div>
+          <button
+            class="flex items-center justify-center rounded-md h-10 px-6 bg-[#d41131] text-white text-sm font-bold hover:bg-[#b00e28]">
+            <span class="truncate">Get Started</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- MAIN CONTENT -->
+      <main class="px-40 flex flex-1 justify-center py-10 fade-in">
+        <div
+          class="layout-content-container flex flex-col w-full max-w-2xl bg-white/80 backdrop-blur-md p-10 rounded-2xl shadow-xl">
+          <div class="text-center mb-8">
+            <h1 class="text-stone-900 text-4xl font-bold">Heart Disease Risk Assessment</h1>
+            <p class="text-stone-600 mt-2 text-lg">
+              Enter your health information to assess your risk of heart disease. This tool provides an estimate and
+              should not replace professional medical advice.
+            </p>
+          </div>
+
+          <!-- FORM (unchanged) -->
+          <!-- FORM START -->
+          <form class="space-y-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6"> <!-- Age -->
+              <div> <label class="block text-sm font-medium pb-2" for="age">Age</label> <input
+                  class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                  id="age" placeholder="Enter your age" /> </div> <!-- Gender -->
+              <div> <label class="block text-sm font-medium pb-2" for="gender">Gender</label> <select
+                  class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                  id="gender">
+                  <option disabled selected value="">Select your gender</option>
+                  <option value="1">Male</option>
+                  <option value="0">Female</option>
+                </select> </div>
+            </div> <!-- Chest Pain Type -->
+            <div> <label class="block text-sm font-medium pb-2" for="cp">Chest Pain Type</label> <select
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="cp">
+                <option disabled selected value="">Select chest pain type</option>
+                <option value="0">Typical Angina</option>
+                <option value="1">Atypical Angina</option>
+                <option value="2">Non-anginal Pain</option>
+                <option value="3">Asymptomatic</option>
+              </select> </div> <!-- Blood Pressure -->
+            <div> <label class="block text-sm font-medium pb-2" for="blood-pressure">Blood Pressure (mmHg)</label>
+              <input
+                class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="blood-pressure" placeholder="e.g., 120" />
+            </div> <!-- Cholesterol -->
+            <div> <label class="block text-sm font-medium pb-2" for="cholesterol">Cholesterol Level (mg/dL)</label>
+              <input
+                class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="cholesterol" placeholder="Enter cholesterol level" />
+            </div> <!-- Fasting Blood Sugar -->
+            <div> <label class="block text-sm font-medium pb-2" for="fbs">Fasting Blood Sugar &gt; 120 mg/dL</label>
+              <select
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="fbs">
+                <option disabled selected value="">Select an option</option>
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+              </select>
+            </div> <!-- Resting ECG -->
+            <div> <label class="block text-sm font-medium pb-2" for="restecg">Resting ECG Results</label> <select
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="restecg">
+                <option disabled selected value="">Select result</option>
+                <option value="0">Normal</option>
+                <option value="1">ST-T Wave Abnormality</option>
+                <option value="2">Left Ventricular Hypertrophy</option>
+              </select> </div> <!-- Max Heart Rate -->
+            <div> <label class="block text-sm font-medium pb-2" for="thalach">Max Heart Rate Achieved</label> <input
+                class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="thalach" placeholder="Enter max heart rate" /> </div> <!-- Exercise Induced Angina -->
+            <div> <label class="block text-sm font-medium pb-2" for="exang">Exercise Induced Angina</label> <select
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="exang">
+                <option disabled selected value="">Select an option</option>
+                <option value="1">Yes</option>
+                <option value="0">No</option>
+              </select> </div> <!-- Oldpeak -->
+            <div> <label class="block text-sm font-medium pb-2" for="oldpeak">ST Depression (Oldpeak)</label> <input
+                class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="oldpeak" placeholder="Enter ST depression" /> </div> <!-- Slope -->
+            <div> <label class="block text-sm font-medium pb-2" for="slope">Slope of Peak Exercise ST Segment</label>
+              <select
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="slope">
+                <option disabled selected value="">Select slope type</option>
+                <option value="0">Upsloping</option>
+                <option value="1">Flat</option>
+                <option value="2">Downsloping</option>
+              </select>
+            </div> <!-- Number of Major Vessels -->
+            <div> <label class="block text-sm font-medium pb-2" for="ca">Number of Major Vessels (0-3)</label> <input
+                type="number" min="0" max="3"
+                class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="ca" placeholder="Enter 0–3" /> </div> <!-- Thalassemia -->
+            <div> <label class="block text-sm font-medium pb-2" for="thal">Thalassemia</label> <select
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
+                id="thal">
+                <option disabled selected value="">Select type</option>
+                <option value="1">Normal</option>
+                <option value="2">Fixed Defect</option>
+                <option value="3">Reversible Defect</option>
+              </select> </div> <!-- Submit -->
+            <div class="flex justify-end pt-4"> <button
+                class="flex items-center justify-center rounded-md h-12 px-8 bg-[#d41131] text-white text-base font-bold hover:bg-[#b00e28] w-full md:w-auto"
+                type="submit"> <span class="truncate">Calculate Risk</span> </button> </div>
+          </form> <!-- FORM END -->
+          <!-- paste your existing form here -->
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.querySelector('form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const features = [
+        Number(document.getElementById('age').value),
+        Number(document.getElementById('gender').value),
+        Number(document.getElementById('cp').value),
+        Number(document.getElementById('blood-pressure').value),
+        Number(document.getElementById('cholesterol').value),
+        Number(document.getElementById('fbs').value),
+        Number(document.getElementById('restecg').value),
+        Number(document.getElementById('thalach').value),
+        Number(document.getElementById('exang').value),
+        Number(document.getElementById('oldpeak').value),
+        Number(document.getElementById('slope').value),
+        Number(document.getElementById('ca').value),
+        Number(document.getElementById('thal').value)
+      ];
+      fetch('http://localhost:5000/predict', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ features: features })
+      })
+        .then(response => response.json())
+        .then(data => {
+          localStorage.setItem('risk', data.risk);
+          window.location.href = "output.html";
+        })
+        .catch(error => {
+          alert("Could not connect to the prediction backend.");
+        });
+    });
+  </script>
+
+
+
+</body>
+
+</html>

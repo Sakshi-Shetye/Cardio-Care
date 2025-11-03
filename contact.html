@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+          animation: {
+            fadeInUp: 'fadeInUp 1s ease-out forwards',
+          },
+          colors: {
+            primary: '#3b82f6',
+            accent: '#6366f1',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-gradient-to-b from-blue-100 via-white to-white font-sans">
+
+  <!-- Container -->
+  <section class="max-w-6xl mx-auto px-6 py-16 text-center animate-fadeInUp">
+    <!-- Heading -->
+    <h1 class="text-4xl font-bold text-gray-800 mb-4">Contact Us</h1>
+    <p class="text-gray-600 max-w-2xl mx-auto mb-12">
+      We have created this design to provide you best health care services. For any queries contact us, email on given IDs.
+    </p>
+
+    <!-- Contact Info Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+      
+      <!-- Email -->
+      <div class="flex flex-col items-center animate-fadeInUp" style="animation-delay: 0.1s; animation-fill-mode: both;">
+        <div class="w-16 h-16 flex items-center justify-center rounded-full bg-primary/20 text-primary text-3xl mb-4 hover:scale-110 transition-transform duration-300">
+          📧
+        </div>
+        <h3 class="text-lg font-semibold text-gray-800">Email Address</h3>
+        <p class="text-gray-600">kawliaarya@gmail.com</p>
+        <p class="text-gray-600">saraaash2005@gmail.com</p>
+          <p class="text-gray-600">sakshishetyecmpn@gmail.com</p>
+      </div>
+      
+      <!-- Phone -->
+      <div class="flex flex-col items-center animate-fadeInUp" style="animation-delay: 0.2s; animation-fill-mode: both;">
+        <div class="w-16 h-16 flex items-center justify-center rounded-full bg-accent/20 text-accent text-3xl mb-4 hover:scale-110 transition-transform duration-300">
+          📞
+        </div>
+        <h3 class="text-lg font-semibold text-gray-800">Phone Number</h3>
+        <p class="text-gray-600">(91) 9156991130</p>
+        <p class="text-gray-600">(91) 9372085793</p>
+      </div>
+      
+      <!-- Work Day -->
+      <div class="flex flex-col items-center animate-fadeInUp" style="animation-delay: 0.3s; animation-fill-mode: both;">
+        <div class="w-16 h-16 flex items-center justify-center rounded-full bg-green-100 text-green-600 text-3xl mb-4 hover:scale-110 transition-transform duration-300">
+          ⏰
+        </div>
+        <h3 class="text-lg font-semibold text-gray-800">Working Hours</h3>
+        <p class="text-gray-600">Mon - Fri: 09:00 - 17:00</p>
+      </div>
+
+      <!-- Weekend Hours -->
+      <div class="flex flex-col items-center animate-fadeInUp" style="animation-delay: 0.4s; animation-fill-mode: both;">
+        <div class="w-16 h-16 flex items-center justify-center rounded-full bg-yellow-100 text-yellow-600 text-3xl mb-4 hover:scale-110 transition-transform duration-300">
+          ⏰
+        </div>
+        <h3 class="text-lg font-semibold text-gray-800">Working Hours (Weekend)</h3>
+        <p class="text-gray-600">Sat - Sun: 09:00 - 15:00</p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
