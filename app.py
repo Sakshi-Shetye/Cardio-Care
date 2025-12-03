@@ -195,6 +195,7 @@ COLUMNS = ['age','sex','cp','trestbps','chol','fbs','restecg',
 # ============================
 # 🔹 Prediction API
 # ============================
+
 @app.route('/predict', methods=['POST'])
 def predict():
     try:
@@ -215,6 +216,27 @@ def predict():
         return jsonify({'risk': risk})
     except Exception as e:
         return jsonify({'error': str(e)}), 500
+# @app.route('/predict', methods=['POST'])
+# def predict():
+#     try:
+#         data = request.get_json()
+#         features = data['features']
+#         input_df = pd.DataFrame([features], columns=COLUMNS)
+
+#         preds = [
+#             int(logistic_model.predict(input_df)[0]),
+#             int(rf_model.predict(input_df)[0]),
+#             int(dt_model.predict(input_df)[0]),
+#             int(knn_model.predict(input_df)[0])
+#         ]
+
+#         print("🔍 Predictions:", preds)  # <-- ADD THIS LINE
+#         votes = sum(preds)
+#         risk = "High Risk" if votes >= 3 else "Low Risk"
+
+#         return jsonify({'risk': risk})
+#     except Exception as e:
+#         return jsonify({'error': str(e)}), 500
 
 
 # ============================

@@ -1,5 +1,4 @@
 <html>
-
 <head>
   <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
   <link as="style"
@@ -12,7 +11,6 @@
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 
   <style>
-    /* Animated Gradient Background */
     body {
       background: linear-gradient(-45deg, #fff5f5, #f0f9ff, #fff0f6, #f9f9f9);
       background-size: 400% 400%;
@@ -21,20 +19,11 @@
     }
 
     @keyframes gradientBG {
-      0% {
-        background-position: 0% 50%;
-      }
-
-      50% {
-        background-position: 100% 50%;
-      }
-
-      100% {
-        background-position: 0% 50%;
-      }
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
     }
 
-    /* Floating medical icons */
     .floating-icon {
       position: absolute;
       opacity: 0.1;
@@ -42,59 +31,22 @@
       animation: float 12s infinite ease-in-out;
     }
 
-    .floating-icon:nth-child(1) {
-      top: 15%;
-      left: 10%;
-      animation-delay: 0s;
-    }
-
-    .floating-icon:nth-child(2) {
-      top: 40%;
-      left: 85%;
-      animation-delay: 3s;
-    }
-
-    .floating-icon:nth-child(3) {
-      top: 70%;
-      left: 20%;
-      animation-delay: 6s;
-    }
-
-    .floating-icon:nth-child(4) {
-      top: 80%;
-      left: 70%;
-      animation-delay: 9s;
-    }
+    .floating-icon:nth-child(1) { top: 15%; left: 10%; animation-delay: 0s; }
+    .floating-icon:nth-child(2) { top: 40%; left: 85%; animation-delay: 3s; }
+    .floating-icon:nth-child(3) { top: 70%; left: 20%; animation-delay: 6s; }
+    .floating-icon:nth-child(4) { top: 80%; left: 70%; animation-delay: 9s; }
 
     @keyframes float {
-      0% {
-        transform: translateY(0px) rotate(0deg);
-      }
-
-      50% {
-        transform: translateY(-40px) rotate(10deg);
-      }
-
-      100% {
-        transform: translateY(0px) rotate(0deg);
-      }
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-40px) rotate(10deg); }
+      100% { transform: translateY(0px) rotate(0deg); }
     }
 
-    /* Fade-in for form */
-    .fade-in {
-      animation: fadeIn 1.5s ease-in-out;
-    }
+    .fade-in { animation: fadeIn 1.5s ease-in-out; }
 
     @keyframes fadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(20px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
     }
   </style>
 </head>
@@ -147,97 +99,134 @@
             </p>
           </div>
 
-          <!-- FORM (unchanged) -->
-          <!-- FORM START -->
+          <!-- FORM -->
           <form class="space-y-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6"> <!-- Age -->
-              <div> <label class="block text-sm font-medium pb-2" for="age">Age</label> <input
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-sm font-medium pb-2" for="age">Age</label>
+                <input required id="age" type="number" min="1"
                   class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                  id="age" placeholder="Enter your age" /> </div> <!-- Gender -->
-              <div> <label class="block text-sm font-medium pb-2" for="gender">Gender</label> <select
-                  class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                  id="gender">
+                  placeholder="Enter your age" />
+              </div>
+              <div>
+                <label class="block text-sm font-medium pb-2" for="gender">Gender</label>
+                <select required id="gender"
+                  class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]">
                   <option disabled selected value="">Select your gender</option>
                   <option value="1">Male</option>
                   <option value="0">Female</option>
-                </select> </div>
-            </div> <!-- Chest Pain Type -->
-            <div> <label class="block text-sm font-medium pb-2" for="cp">Chest Pain Type</label> <select
-                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="cp">
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="cp">Chest Pain Type</label>
+              <select required id="cp"
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]">
                 <option disabled selected value="">Select chest pain type</option>
                 <option value="0">Typical Angina</option>
                 <option value="1">Atypical Angina</option>
                 <option value="2">Non-anginal Pain</option>
                 <option value="3">Asymptomatic</option>
-              </select> </div> <!-- Blood Pressure -->
-            <div> <label class="block text-sm font-medium pb-2" for="blood-pressure">Blood Pressure (mmHg)</label>
-              <input
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="blood-pressure">Blood Pressure (mmHg)</label>
+              <input required type="number" id="blood-pressure"
                 class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="blood-pressure" placeholder="e.g., 120" />
-            </div> <!-- Cholesterol -->
-            <div> <label class="block text-sm font-medium pb-2" for="cholesterol">Cholesterol Level (mg/dL)</label>
-              <input
+                placeholder="e.g., 120" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="cholesterol">Cholesterol Level (mg/dL)</label>
+              <input required type="number" id="cholesterol"
                 class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="cholesterol" placeholder="Enter cholesterol level" />
-            </div> <!-- Fasting Blood Sugar -->
-            <div> <label class="block text-sm font-medium pb-2" for="fbs">Fasting Blood Sugar &gt; 120 mg/dL</label>
-              <select
-                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="fbs">
+                placeholder="Enter cholesterol level" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="fbs">Fasting Blood Sugar &gt; 120 mg/dL</label>
+              <select required id="fbs"
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]">
                 <option disabled selected value="">Select an option</option>
                 <option value="1">Yes</option>
                 <option value="0">No</option>
               </select>
-            </div> <!-- Resting ECG -->
-            <div> <label class="block text-sm font-medium pb-2" for="restecg">Resting ECG Results</label> <select
-                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="restecg">
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="restecg">Resting ECG Results</label>
+              <select required id="restecg"
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]">
                 <option disabled selected value="">Select result</option>
                 <option value="0">Normal</option>
                 <option value="1">ST-T Wave Abnormality</option>
                 <option value="2">Left Ventricular Hypertrophy</option>
-              </select> </div> <!-- Max Heart Rate -->
-            <div> <label class="block text-sm font-medium pb-2" for="thalach">Max Heart Rate Achieved</label> <input
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="thalach">Max Heart Rate Achieved</label>
+              <input required type="number" id="thalach"
                 class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="thalach" placeholder="Enter max heart rate" /> </div> <!-- Exercise Induced Angina -->
-            <div> <label class="block text-sm font-medium pb-2" for="exang">Exercise Induced Angina</label> <select
-                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="exang">
+                placeholder="Enter max heart rate" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="exang">Exercise Induced Angina</label>
+              <select required id="exang"
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]">
                 <option disabled selected value="">Select an option</option>
                 <option value="1">Yes</option>
                 <option value="0">No</option>
-              </select> </div> <!-- Oldpeak -->
-            <div> <label class="block text-sm font-medium pb-2" for="oldpeak">ST Depression (Oldpeak)</label> <input
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="oldpeak">ST Depression (Oldpeak)</label>
+              <input required type="number" step="any" id="oldpeak"
                 class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="oldpeak" placeholder="Enter ST depression" /> </div> <!-- Slope -->
-            <div> <label class="block text-sm font-medium pb-2" for="slope">Slope of Peak Exercise ST Segment</label>
-              <select
-                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="slope">
+                placeholder="Enter ST depression" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="slope">Slope of Peak Exercise ST Segment</label>
+              <select required id="slope"
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]">
                 <option disabled selected value="">Select slope type</option>
                 <option value="0">Upsloping</option>
                 <option value="1">Flat</option>
                 <option value="2">Downsloping</option>
               </select>
-            </div> <!-- Number of Major Vessels -->
-            <div> <label class="block text-sm font-medium pb-2" for="ca">Number of Major Vessels (0-3)</label> <input
-                type="number" min="0" max="3"
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="ca">Number of Major Vessels (0–3)</label>
+              <input required type="number" min="0" max="3" id="ca"
                 class="form-input w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="ca" placeholder="Enter 0–3" /> </div> <!-- Thalassemia -->
-            <div> <label class="block text-sm font-medium pb-2" for="thal">Thalassemia</label> <select
-                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]"
-                id="thal">
+                placeholder="Enter 0–3" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium pb-2" for="thal">Thalassemia</label>
+              <select required id="thal"
+                class="form-select w-full rounded-md border border-stone-300 h-12 p-3 text-base focus:ring-2 focus:ring-[#d41131]">
                 <option disabled selected value="">Select type</option>
                 <option value="1">Normal</option>
                 <option value="2">Fixed Defect</option>
                 <option value="3">Reversible Defect</option>
-              </select> </div> <!-- Submit -->
-            <div class="flex justify-end pt-4"> <button
+              </select>
+            </div>
+
+            <div class="flex justify-end pt-4">
+              <button
                 class="flex items-center justify-center rounded-md h-12 px-8 bg-[#d41131] text-white text-base font-bold hover:bg-[#b00e28] w-full md:w-auto"
-                type="submit"> <span class="truncate">Calculate Risk</span> </button> </div>
-          </form> <!-- FORM END -->
-          <!-- paste your existing form here -->
+                type="submit">
+                <span class="truncate">Calculate Risk</span>
+              </button>
+            </div>
+          </form>
         </div>
       </main>
     </div>
@@ -261,6 +250,7 @@
         Number(document.getElementById('ca').value),
         Number(document.getElementById('thal').value)
       ];
+
       fetch('http://localhost:5000/predict', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -271,14 +261,8 @@
           localStorage.setItem('risk', data.risk);
           window.location.href = "output.html";
         })
-        .catch(error => {
-          alert("Could not connect to the prediction backend.");
-        });
+        .catch(() => alert("Could not connect to the prediction backend."));
     });
   </script>
-
-
-
 </body>
-
 </html>
